@@ -1,5 +1,5 @@
 import { NextRequest } from 'next/server';
-import { publish, snapshot, sseRegister, sseUnregister } from '../../../lib/log/state';
+import { publish, snapshot, sseRegister, sseUnregister } from '../../../../lib/log/state';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
